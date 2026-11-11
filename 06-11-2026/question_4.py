@@ -6,5 +6,5 @@ b = list(map(lambda x: x + 10, a))
 c = list(filter(lambda x: x > 30, b))
 
 print("After adding 10:", b)
-print("Elements greater than 30:", c)
+print("Elements greater than 30:", c).
 
